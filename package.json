@@ -1,0 +1,26 @@
+{
+  "name": "anchorline-news-pilot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "imapflow": "^1.0.164",
+    "mailparser": "^3.7.1",
+    "next": "^15.5.31",
+    "nodemailer": "^6.9.16",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/mailparser": "^3.4.5",
+    "@types/node": "^22.10.0",
+    "@types/nodemailer": "^6.4.17",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

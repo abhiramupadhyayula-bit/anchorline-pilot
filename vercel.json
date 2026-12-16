@@ -1,0 +1,7 @@
+{
+  "crons": [
+    { "path": "/api/run?phase=open", "schedule": "0 13 * * 1-5" },
+    { "path": "/api/run?phase=mid", "schedule": "0 17 * * 1-5" },
+    { "path": "/api/run?phase=close", "schedule": "0 20 * * 1-5" }
+  ]
+}
