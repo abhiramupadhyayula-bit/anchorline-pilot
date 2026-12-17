@@ -1,6 +1,6 @@
 # Anchorline Capital · News-Driven Trading Pilot
 
-An autonomous agent that trades Anchorline's $100,000 **Alpaca paper** account from public news and SEC filings, under the investment committee's rules, with no human in the loop.
+An autonomous agent that trades Anchorline's $100,000 **Alpaca paper** account from public news and SEC filings, under the investment committee's rules, with no human in the loop. 
 
 **Live dashboards:** `/karthik` (investment head) · `/owner` (Mr Anand) · `/family/iyer` (representative client family) · `/` (index)
 
